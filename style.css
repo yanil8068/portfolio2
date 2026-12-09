@@ -108,10 +108,10 @@ body {
   transform: translatey(0px);
   animation: float 2.5s ease-in-out infinite;
   margin: auto;
-}
-.features .imgg img {
-  width: 100%;
-  height: auto;
+  img {
+    width: 100%;
+    height: auto;
+  }
 }
 
 .features h1 {
@@ -324,6 +324,22 @@ nav ul li a {
   background: rgb(15, 10, 88);
   border-radius: 5px;
 }
+.edu_item {
+  margin-bottom: 12px;
+}
+.edu_item:last-child {
+  margin-bottom: 0;
+}
+.edu_degree {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: white;
+}
+.edu_school {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.78);
+  margin-top: 2px;
+}
 .completed {
   margin: 0 20px;
   padding: 15px;
@@ -391,13 +407,22 @@ nav ul li a {
     font-size: 0.9rem;
   }
   #about {
-    height: 140vh;
+    min-height: 100vh;
+    height: auto;
   }
   .about_left {
     height: 60%;
   }
   .educationandcompleted {
-    margin: 10px 0px;
+    margin: 15px 0px;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .education,
+  .completed {
+    width: 90%;
+    margin: 0;
   }
 
   .features_desc {
@@ -755,8 +780,8 @@ nav ul li a {
 .certificates_main .two,
 .certificates_main .three,
 .certificates_main .four {
-  flex-basis: 22%;
-  min-width: 250px;
+  flex-basis: 26%;
+  min-width: 260px;
   height: auto;
   border-radius: 12px;
   text-align: left;
@@ -1088,7 +1113,8 @@ input[type="submit"] {
   padding: 8px 0;
 }
 .specifit_info_techskills h5 {
-  font-size: 20px;
+  font-size: 17px;
+  line-height: 1.3;
   margin-left: 10px;
 }
 
@@ -1318,6 +1344,13 @@ input[type="submit"] {
   font-size: 16px;
   color: rgba(255, 255, 255, 0.7);
   margin-bottom: 10px;
+}
+
+.cert_desc {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 12px;
 }
 
 .cert_date {
